@@ -11,6 +11,8 @@
 
 # THEORY:
 The Wiener-Khinchin theorem states that the power spectral density of a wide sense stationary random process is the Fourier transform of the corresponding autocorrelation function.
+<img width="372" height="59" alt="image" src="https://github.com/user-attachments/assets/459684e8-d4f5-45ab-88a7-7e9535e0d35c" />
+
 
 # Algorithm
 1.	Load or Define the Signal: Input your time-domain signal.
@@ -21,16 +23,21 @@ The Wiener-Khinchin theorem states that the power spectral density of a wide sen
 # PROCEDURE
 
 ●	Refer Algorithms and write code for the experiment.
+
 ●	Open SCILAB in System
+
 ●	Type your code in New Editor
+
 ●	Save the file
+
 ●	Execute the code
+
 ●	If any Error, correct it in code and execute again
+
 ●	Verify the generated waveform using Tabulation and Model Waveform
 
 
 
-# <img width="1363" height="757" alt="exp-7 out" src="https://github.com/user-attachments/assets/51ca61e9-50a2-42b3-b9d8-245f791f2057" />
 PROGRAM:
 ```
 clc
