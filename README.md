@@ -11,6 +11,8 @@
 
 # THEORY:
 The Wiener-Khinchin theorem states that the power spectral density of a wide sense stationary random process is the Fourier transform of the corresponding autocorrelation function.
+
+
 <img width="372" height="59" alt="image" src="https://github.com/user-attachments/assets/459684e8-d4f5-45ab-88a7-7e9535e0d35c" />
 
 
